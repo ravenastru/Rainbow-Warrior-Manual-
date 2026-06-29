@@ -3277,9 +3277,9 @@ The sovereign peace that liberates mankind.
 
 | MERCURY  | Purple      | soul          | CONSCIOUSNESS | intuition |
 
-| VENUS    | Blue        | etheric       | ELECTRICITY   | hearing |
+| VENUS    | Blue        | etheric       | ELECTRICITY   | sight |
 
-| EARTH    | Green       | spiritual     | AIR           | sight |
+| EARTH    | Green       | spiritual     | AIR           | sound |
 
 | MARS     | Yellow      | mental        | FIRE          | smell |
 
