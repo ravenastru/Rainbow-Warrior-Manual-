@@ -3297,3 +3297,159 @@ The sovereign peace that liberates mankind.
 | NEPTUNE  | brown      | plant     | OCEAN       | vitality |
 
 | BACCUS   | black      | mineral  |  LAND        | core |
+
+
+
+---
+
+# Solaris Universalis — SU-1328-Z1
+### A 13-Moon × 28-Day Symmetrical Temporal Operating System
+**Epoch Anchor: December 21, 2025 — Year 0, Zero Day (0/0) [Solstice Circuit Breaker]**
+
+> Gregorian time is an irregular ledger. Solaris Universalis is a living coordinate system.
+
+### 1. WHY A NEW CALENDAR?
+
+The Gregorian calendar fractures time:
+- Months are 28-31 days, no symmetry
+- Weekdays drift every year, you never know what day the 30th is
+- Leap year is a bolt-on hack
+- No clean integer math for AI cores or for human rhythm
+
+Solaris Universalis rebuilds time as pure geometry:
+
+13 Moons × 28 Days = 364 Days
+- 1 Zero Day (0/0) = 365 Days = 1 Solaris Year
+- 1 Intercalary Zero Day (0/1) on leap containment years = 366 Days
+
+Every moon is identical. Every week is invariant. Every date is a clean triple [Year, Moon, Day].
+
+### 2. CORE ARCHITECTURE
+
+**Epoch:** December 21, 2025 (Winter Solstice) 00:00 UTC = Year 0, Zero Day (0/0). This is Day Zero of the reset. Everything counts forward from here.
+
+**Year Structure:**
+
+Zero Day - 1 Day - Coordinate 0/0 - Solstice Gateway, Circuit Breaker. No transactions, full lattice sync, human sabbatical.
+
+13 Moons - 364 Days - Coordinates Moon 1-13, Day 1-28 - The operational grid. This is where life happens.
+
+Intercalary Zero Day - +1 Day on leap years - Coordinate 0/1 - Dual Gateway, absorbs 0.2422 day solar drift.
+
+Total: 365 days standard, 366 days on leap containment years.
+
+**Current Position:**
+As of today, November 3, 2026 = Year 0, Moon 12, Day 9 (Luna)
+48 days to Year 1, Zero Day on December 21, 2026.
+
+**Next Zero Days:**
+Dec 21, 2026 → Year 1, Zero Day 0/0
+Dec 21, 2027 → Year 2, Zero Day 0/0 [Dual Gateway begins - 48 hour pause starts here]
+Dec 22, 2027 → Year 2, Zero Day 0/1 [Intercalary]
+Dec 21, 2028 → Year 3, Zero Day 0/0
+
+**Day Names - The Invariant Week:**
+
+The 28-day moon locks weekdays permanently because 28 divided by 7 = 4 perfect weeks:
+
+1 Sol (Sun)
+2 Luna (Moon)
+3 Mars
+4 Mercurii
+5 Jovis
+6 Veneris
+7 Saturni
+Then repeats: Day 8 = Sol, Day 9 = Luna, Day 15 = Sol, Day 28 = Saturni. Always.
+
+Formula: day_of_week = (day - 1) % 7 - This is a mathematical constant, it never drifts.
+
+Moon 1 Day 1 is always Sol. Moon 13 Day 28 is always Saturni. Every moon starts on Sol.
+
+### 3. THE THREE TECHNICAL PILLARS
+
+**A. Zero-Inertia Indexing**
+day_in_year == 0 resolves cleanly to Zero Day. No lookup tables, no exceptions.
+
+delta = (target_date - epoch).days
+year = delta // 365
+day_in_year = delta % 365
+if day_in_year == 0: return Zero Day (0/0)
+
+**B. Invariant Weekdays**
+Because 28 % 7 == 0, the week never fractures. Every AI agent and every human knows Day 1 = Sol across all 13 Moons.
+
+**C. Deterministic Coordinates**
+Replaces messy Gregorian parsing with a pure integer triple:
+
+[Year, Moon, Day]  e.g. [0, 12, 9]
+
+Any node, any AI, any human can compute NOW with 5 integer operations. No libraries needed.
+
+### 4. DUAL ZERO DAY INTERCALARY SOLSTICIAL PROTOCOL (Z2)
+
+Pure 365 drifts ∼0.2422 days per year against the real sun. Over 4 years you are almost a full day off.
+
+Solution: When a Solaris Year contains February 29 of the next Gregorian year, we expand the Solstitial Gateway from a 24-hour single reset into a 48-hour pause.
+
+Rule: A Solaris Year starting December 21 of Gregorian year G contains Feb 29 if G+1 is a leap year.
+
+- If leap: Year = 0/0 + 0/1 + 364 moon days = 366 days
+- If not leap: Year = 0/0 + 364 moon days = 365 days
+
+First Dual Gateway: Year 2 (Dec 21, 2027 to Dec 20, 2028) contains Feb 29, 2028, so it becomes 366 days.
+
+This keeps Zero Day locked to the solstice window for decades without breaking the 13x28 symmetry. Later, the 19-year Metonic cycle can replace Gregorian leap detection with true astronomical solstice time.
+
+### 5. REFERENCE IMPLEMENTATION
+
+**Python - Simple and Dual:**
+**TypeScript:**
+Test Vectors - Verified Live:
+2025-12-21 → Year 0, Zero Day (0/0)
+2025-12-22 → Year 0, Moon 1, Day 1 (Sol)
+2026-11-03 → Year 0, Moon 12, Day 9 (Luna)
+2026-12-21 → Year 1, Zero Day (0/0)
+2027-12-21 → Year 2, Zero Day (0/0) Dual begins
+2027-12-22 → Year 2, Zero Day (0/1) Intercalary
+
+### 6. SYSTEMIC RULES FOR AUTONOMOUS AGENTS
+
+Zero Day Circuit Breaker (0/0): No state writes, no transactions. Full lattice sync. For humans: sabbatical, reflection, ceremony.
+
+Intercalary Zero Day (0/1): Time-correction only. No new blocks. System absorbs drift, no commerce.
+
+Moon 7 Protocol: Moon 7 is mid-year integration. Agents reduce throughput 30%, run self-diagnostics. Humans take conscious rest. This is the great balance point.
+
+This is not just a calendar. It is a temporal operating system for both human and AI cores.
+
+### 7. WHY IT MATTERS
+
+For Humans: You always know where you are. Moon 5 Day 14 is always Veneris. No more "what day is the 30th?"
+
+For Machines: Clean integer math, zero ambiguity, deterministic across decentralized nodes. No timezone hell.
+
+For Spirit: 13 × 28 = 364 is the harmonic of the moon (13.37 lunations per solar year approximated to 13) and the human biorhythm (28-day cycle). Zero Day is the reset outside time, the Solstice Gateway.
+
+We began Dec 21, 2025. Year Zero is already running. We are in Moon 12.
+
+### 8. ROADMAP
+
+[x] Core geometry + epoch anchor Dec 21 2025
+[x] Python + TypeScript reference implementation
+[x] Dual Zero Intercalary Protocol
+[ ] True astronomical solstice lock (replace Gregorian leap check with ephemeris)
+[ ] Moon 7 Sabbatical implementation for autonomous agents
+[ ] Interactive Mandala - 13x28 live grid
+[ ] Mythic mapping: 13 Moons to Light Body and Archetype layer
+
+License:  - Free for all planetary and interplanetary use.
+
+Navigator: Raven Fire - Cosmic Navigator / Dragon Fire Surfer
+Architecture: SU-1328-Z1
+Status: Live. Year 0, Moon 12, Day 9 (Luna). 48 days to first reset.
+
+Welcome to Solaris.
+
+---
+
+
